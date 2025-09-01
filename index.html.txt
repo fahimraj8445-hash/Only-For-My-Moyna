@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>তোমার জন্য একটি চিঠি</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f5e6d3;
+      margin: 0;
+      font-family: 'Noto Serif Bengali', serif;
+    }
+    .envelope {
+      position: relative;
+      width: 300px;
+      height: 200px;
+      background: #d6336c;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      overflow: hidden;
+    }
+    .flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #b02554;
+      clip-path: polygon(0 0, 100% 0, 50% 50%);
+      transition: transform 1s;
+      transform-origin: top;
+      z-index: 2;
+    }
+    .letter {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #fff;
+      padding: 20px;
+      box-sizing: border-box;
+      overflow-y: auto;
+      transition: top 1s;
+      z-index: 1;
+    }
+    .open .flap {
+      transform: rotateX(180deg);
+    }
+    .open .letter {
+      top: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="envelope" onclick="this.classList.toggle('open')">
+    <div class="flap"></div>
+    <div class="letter">
+      <h3>প্রিয়তমা কেয়া,</h3>
+      <p>
+        আমার রানী, বউ, জান, কলিজা—যাই বলি তোমার জন্য কম হয়ে যায়। দুনিয়াতে যদি সবথেকে সুন্দর কিছু থেকে থাকে সম্বোধন করার জন্য, নিঃসন্দেহে আমি তোমার নাম বসাতাম বা তোমাকে সেই নামেই ডাকতাম। যাই হোক, মা-বোনের পর ২য় কোন নারী যদি পৃথিবীতে থেকে থাকে সেটা তুমি, যাকে আমি ভালোবাসি।
+      </p>
+      <p>
+        আজকে তো চিঠি দিবস। আমি তো আর পাশে নাই—এই কষ্ট শেয়ার না করি? তাই তোমাকে চিঠির একটা ফীল দেয়ার জন্য এই চিঠি দিলাম। জান, শুনো... প্রথমত ধন্যবাদ লাইফে এন্ট্রি নেয়ার জন্য, দ্বিতীয়ত আমার হওয়ার জন্য। আমি তোমার চোখের দিকে তাকালে মনে হয়, এ দুনিয়ায় আর কিছু জানার নেই। সেই চোখে একেক দিন একেক রকম আলো—কখনো ভোরের সূর্য, কখনো সন্ধ্যার বিষণ্নতা, আবার কখনো বৃষ্টিভেজা কোনো বিকেল।
+      </p>
+      <p>
+        আমি বুঝতে শিখেছি, ভালোবাসা কোনো জটিল গাণিতিক সমীকরণ নয়—এটা অনুভবের এক নিঃশব্দ ভাষা, যেটা তুমি শিখিয়ে দিয়েছো। তোমাকে পেয়ে আমার জীবনটা যেন এক নতুন অধ্যায়ে প্রবেশ করেছে। তুমি শুধু আমার প্রেমিকা নও, তুমি আমার গল্পের প্রতিটি পৃষ্ঠা, আমার কবিতার প্রতিটি ছন্দ, আমার নিশ্বাসের প্রতিটি ধ্বনি।
+      </p>
+      <p>
+        আমি তোমাকে নিয়ে ভবিষ্যতের স্বপ্ন দেখি—যেখানে প্রতিটি সকাল শুরু হবে তোমার হাসি দিয়ে, আর প্রতিটি রাত ঘুমিয়ে পড়বে তোমার কোমল স্পর্শে। সারাজীবন পাশে থেকো। ভালোবাসি কেয়া, অনেক অনেক ভালোবাসি…
+      </p>
+      <p>
+        ভালোবাসা জানিও…<br>
+        ইতি,<br>
+        তোমার 329 কিমি দূরে থাকা অভাগা প্রেমিক 💌
+      </p>
+    </div>
+  </div>
+</body>
+</html>
